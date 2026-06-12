@@ -1,0 +1,8 @@
+{
+  "credentials_file": "credentials.json",
+  "token_dir": "token.json",
+  "sheet_file": "sheet.json",
+  "output_dir": "output/TBL",
+  "aes_key": "96C7CF3BC0A8008CD6B62137A854D9AB",
+  "aes_iv": "0AA124F335C3E5CF1F483AD74F7306E2"
+}

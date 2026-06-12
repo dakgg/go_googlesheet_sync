@@ -1,0 +1,10 @@
+{
+  "credentials_file": "credentials.json",
+  "token_dir": "token.json",
+  "sheet_file": "sheet.json",
+  "output_dir": "output",
+  "tables": {
+    "character": { "spreadsheet_id": "1pjbriAZTNFIvaOt1JR3FVEuCW_inig5jf1nt1-zAByE" },
+    "item": { "spreadsheet_id": "1v2iTOtRwFY9SNFJuxgGyz7LX6bKhxsOC3Nx_yOm283c" }
+  }
+}
